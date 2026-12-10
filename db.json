@@ -1,0 +1,30 @@
+{
+  "student": [
+    {
+      "id": "1",
+      "name": "pavi",
+      "email": "lakshmi@example.com"
+    },
+    {
+      "id": "2",
+      "name": "sri",
+      "email": "sri@example.com"
+    },
+    {
+      "id": "3",
+      "name": "siri",
+      "email": "siri@example.com"
+    },
+    {
+      "id": "4",
+      "name": "karthik",
+      "email": "karthik@example.com"
+    },
+    {
+      "id": "5",
+      "name": "lakshman Naidu",
+      "email": "lakshman.Naidu@example.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
